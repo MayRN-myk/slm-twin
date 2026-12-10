@@ -1,0 +1,12 @@
+figure.dpi: 110
+savefig.dpi: 200
+savefig.bbox: tight
+font.size: 10
+axes.titlesize: 11
+axes.labelsize: 10
+axes.grid: False
+axes.spines.top: False
+axes.spines.right: False
+image.cmap: inferno
+legend.frameon: False
+lines.linewidth: 1.6

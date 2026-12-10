@@ -1,0 +1,19 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+data/synthetic/
+docs/
+
+# Personal notes and logs
+notes.md
+slm_twin_terminal.txt
+*.log
+
+# Python environment and secrets
+venv/
+.env
+.env.*
+!.env.example
